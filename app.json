@@ -1,0 +1,33 @@
+{
+  "id": "pandoc-server",
+  "recipe": "pandoc-server-v1",
+  "version": "3.14.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-pandoc-server#readme",
+  "official": "https://pandoc.org/pandoc-server.html",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Pandoc Server",
+      "auth": "John MacFarlane and Pandoc contributors",
+      "descript": "Convert documents with the built-in Pandoc HTTP API.",
+      "important": "Uses HTTP port 19238 on NAS loopback. Submit document content in the request body.",
+      "release_note": "First TOS release of the standalone Pandoc document conversion API."
+    },
+    "zh-cn": {
+      "name": "Pandoc Server",
+      "auth": "John MacFarlane 与 Pandoc 贡献者",
+      "descript": "通过 Pandoc 内置 HTTP 接口转换文档格式。",
+      "important": "使用 NAS 本机回环 HTTP 端口 19238。文档内容通过请求正文提交。",
+      "release_note": "首次发布 TOS 版本，提供独立 Pandoc 文档转换接口。"
+    },
+    "zh-hk": {
+      "name": "Pandoc Server",
+      "auth": "John MacFarlane 與 Pandoc 貢獻者",
+      "descript": "透過 Pandoc 內置 HTTP 介面轉換文件格式。",
+      "important": "使用 NAS 本機迴環 HTTP 連接埠 19238。文件內容透過請求本文提交。",
+      "release_note": "首次發佈 TOS 版本，提供獨立 Pandoc 文件轉換介面。"
+    }
+  }
+}
